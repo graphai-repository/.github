@@ -1,0 +1,42 @@
+name: 기타 요청사항
+description: 기능 제안, 조사 요청, 성능 검증 등의 요청사항이 있을 경우 사용하는 템플릿입니다.
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        요청을 받는 사람이 배경을 모른다는 전제로 작성해 주세요.
+        구체적인 구현 방법이나 최종 결론이 정해지지 않은 요청도 괜찮습니다.
+
+  - type: textarea
+    id: request
+    attributes:
+      label: 요청 사항 설명
+      description: 어떤 기능을 원하는지, 무엇을 조사하거나 검증해야 하는지 설명해 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: related-project
+    attributes:
+      label: 관련 프로젝트
+      description: |
+        관련 고객사나 사업, 내부 제품·솔루션을 적어 주세요.
+        특정 프로젝트와 관련이 없다면 "해당 없음"으로 작성해 주세요.
+      placeholder: |
+        예: A 고객사 PoC / B 과제 / 내부 솔루션 개발 
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 요청 사항의 맥락
+      description: |
+        요청이 나오게 된 상황과 배경, 현재 겪는 문제나 필요성을 설명해 주세요.
+        관련 논의나 참고 자료가 있으면 링크를 함께 남겨 주세요.
+      placeholder: |
+        예: 고객사가 서비스 중단에 대비한 구성을 문의했습니다.
+        현재 단일 서버로 운영하고 있어, 제안에 앞서 지원 범위를 확인하려고 합니다.
+    validations:
+      required: true
